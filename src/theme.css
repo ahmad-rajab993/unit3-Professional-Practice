@@ -1,0 +1,65 @@
+:root {
+  --background: #f9f9f9;
+  --foreground: #333333;
+
+  --card: #ececec;
+  --card-foreground: #333333;
+  
+  --primary: #6c5ce7;
+  --primary-foreground: #ffffff;
+
+
+  --muted: #c9c4b5;
+  --muted-foreground: #6e6e6e;
+
+  --accent: #8b9467;
+  --accent-foreground: #ffffff;
+  --border:#d4d4d4;
+  
+  --font-sans: Inter, system-ui, sans-serif;
+
+  --radius: 0.5rem;
+
+  
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem; 
+}
+.dark{
+
+ --background: #1a1d23;
+  --foreground: #e5e5e5;
+  --card: #2f3436;
+  --card-foreground: #e5e5e5;
+ 
+  --primary: #6c5ce7;
+  --primary-foreground: #ffffff;
+  
+  --muted: #444444;
+  --muted-foreground: #a3a3a3;
+  --accent: #6495ed;
+  --accent-foreground: #e5e5e5;
+  
+  --border: #444444;
+  }
+
+  @theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  
+  --color-border: var(--border);
+ 
+
+  --font-sans: var(--font-sans);
+  
+}

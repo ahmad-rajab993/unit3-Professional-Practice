@@ -1,0 +1,13 @@
+name,category_id,description,price,quantity,image
+Laptop,1,"A portable computer for classes, coding and everyday work.",850,6,laptop.jpg
+Headphones,2,Over-ear headphones for music and online classes.,120,12,headphones.jpg
+Smart Watch,3,A wristwatch for activity tracking and notifications.,200,0,watch.jpg
+Keyboard,4,A desktop keyboard for typing and programming.,75,15,keyboard.jpg
+Wireless Mouse,4,A compact wireless mouse for a tidy desk.,35,21,mouse.jpg
+Monitor,1,A separate display for a larger workspace.,250,0,monitor.jpg
+Smartphone,3,"A mobile phone for calls, apps and photos.",600,7,smartphone.jpg
+Tablet,1,A touchscreen tablet for reading and taking notes.,320,4,tablet.jpg
+Bluetooth Speaker,2,A portable speaker for playing music wirelessly.,80,0,speaker.jpg
+Camera,5,A digital camera for photos and video.,750,3,camera.jpg
+Wireless Earbuds,2,Compact earbuds for listening on the move.,95,11,earbuds.jpg
+Power Bank,4,A portable battery for charging mobile devices.,45,0,powerbank.jpg
